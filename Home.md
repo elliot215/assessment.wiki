@@ -6,4 +6,4 @@
  GoogleChrome でしか動作確認をしていません。
 
 ### 結果
- [こちら](./Results)
+ [診断結果一覧はこちら](./Results)
